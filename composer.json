@@ -1,0 +1,30 @@
+{
+  "name": "tourze/load-balancer",
+  "description": "",
+  "type": "library",
+  "homepage": "https://github.com/tourze/load-balancer",
+  "license": "MIT",
+  "require": {
+    "composer-runtime-api": "^2.0",
+    "psr/cache": "^2.0 || ^3.0",
+    "symfony/cache": "^7.3"
+  },
+  "require-dev": {
+    "phpstan/phpstan": "^2.1",
+    "phpunit/phpunit": "^11.5",
+    "tourze/phpunit-base": "1.*"
+  },
+  "autoload": {
+    "psr-4": {
+      "Tourze\\LoadBalance\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Tourze\\LoadBalance\\Tests\\": "tests/"
+    }
+  },
+  "extra": {
+    "release-version": "0.0.*"
+  }
+}
